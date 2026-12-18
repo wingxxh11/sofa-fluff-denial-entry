@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/wingxxh11/sofa-fluff-denial-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 [![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/wingxxh11/sofa-fluff-denial-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-A golden retriever sits proudly amid exploded sofa cushion fluff, half-lidded side-glance and one raised "talk to the paw" palm denying everything while stuffing fountains from both torn cushions. One 1024x1024 editorial-cartoon picture, rasterised by hand with the Python standard library only.
+A golden retriever sits proudly amid exploded sofa cushion fluff, half-lidded side-glance and one raised palm denying everything — the vacuum beside it, hose choked with stuffing and plug pulled, clearly did it. One 1024x1024 editorial-cartoon picture, rasterised by hand with the Python standard library only.
 
 ## Run it
 
